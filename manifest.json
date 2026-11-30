@@ -1,12 +1,12 @@
 {
- "name": "Valkordatore",
- "short_name": "Valkordatore",
+ "name": "Akkordatorr",
+ "short_name": "Akkordatorr",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "orientation": "portrait",
- "background_color": "#fbf5e3",
- "theme_color": "#fbf5e3",
+ "background_color": "#0b0705",
+ "theme_color": "#0b0705",
  "icons": [
   {
    "src": "icon-192.png",
